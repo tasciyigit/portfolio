@@ -4,72 +4,168 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Yiğit Taşçı'nın geliştirdiği web uygulamaları ve küçük araçlar.">
     <title>Yiğit Taşçı | Uygulamalar</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro:wght+400;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 
 <body>
+
     <header>
         <div class="container">
             <h1>Yiğit<span class="highlight">Taşçı</span>.</h1>
-            <p>Elektronik &amp; Yazılım Projeleri</p>
-            <nav class="header-buttons" aria-label="Ana gezinme">
-                <a href="index.html" class="nav-btn"><i class="fas fa-list-check" aria-hidden="true"></i> Projelerim</a>
-                <a href="uygulamalar.html" class="nav-btn active" aria-current="page"><i class="fas fa-layer-group" aria-hidden="true"></i> Uygulamalar</a>
-                <a href="3d.html" class="nav-btn"><i class="fas fa-cube" aria-hidden="true"></i> 3D Baskılar</a>
-                <a href="hakkimda.html" class="nav-btn"><i class="fas fa-user-circle" aria-hidden="true"></i> Hakkımda</a>
-                <a href="iletisim.html" class="nav-btn"><i class="fas fa-paper-plane" aria-hidden="true"></i> İletişim</a>
-            </nav>
+            <p>Elektronik & Yazılım Projeleri</p>
+
+            <div class="header-buttons">
+                <a href="index.html" class="nav-btn"><i class="fas fa-list-check"></i> Projelerim</a>
+                <a href="uygulamalar.html" class="nav-btn active"><i class="fas fa-layer-group"></i> Uygulamalar</a>
+                <a href="3d.html" class="nav-btn"><i class="fas fa-cube"></i> 3D Baskılar</a>
+                <a href="hakkimda.html" class="nav-btn"><i class="fas fa-user-circle"></i> Hakkımda</a>
+                <a href="iletisim.html" class="nav-btn"><i class="fas fa-paper-plane"></i> İletişim</a>
+            </div>
         </div>
     </header>
 
-    <main class="projects-section">
+    <section class="projects-section">
         <div class="container">
             <h2 class="section-title">Uygulamalar</h2>
+
             <div class="projects-grid">
-                <article class="project-card">
-                    <div class="card-icon" aria-hidden="true"><i class="fas fa-palette"></i></div>
+                <div class="project-card">
+                    <div class="card-icon"><i class="fas fa-palette"></i></div>
                     <h3>Renk Hafıza Oyunu</h3>
-                    <p>Gösterilen rengi aklında tut, sonra tonunu, doygunluğunu ve parlaklığını ayarlayıp tahmin et. Tek başına veya arkadaşlarınla oyna.</p>
-                    <a class="details-btn app-link" href="https://tasciyigit.github.io/color/" target="_blank" rel="noopener noreferrer">Oyunu aç <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-                </article>
+                    <p>Renkleri hafızanda tut, yeniden oluşturmaya çalış ve arkadaşlarınla yarış.</p>
+                    <a class="details-btn app-link" href="https://tasciyigit.github.io/color/" target="_blank" rel="noopener noreferrer">Oyunu aç <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
 
-                <article class="project-card">
-                    <div class="card-icon" aria-hidden="true"><i class="fas fa-dharmachakra"></i></div>
+                <div class="project-card">
+                    <div class="card-icon"><i class="fas fa-dharmachakra"></i></div>
                     <h3>Çark</h3>
-                    <p>Seçeneklerini ekle, çarkı çevir; yazı tura at veya isimleri takımlara ayır.</p>
-                    <a class="details-btn app-link" href="https://tasciyigit.github.io/cark/" target="_blank" rel="noopener noreferrer">Çarkı aç <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-                </article>
+                    <p>Çarkı çevir, yazı tura at veya isimleri takımlara ayır.</p>
+                    <a class="details-btn app-link" href="https://tasciyigit.github.io/cark/" target="_blank" rel="noopener noreferrer">Çarkı aç <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
 
-                <article class="project-card">
-                    <div class="card-icon" aria-hidden="true"><i class="fab fa-youtube"></i></div>
+                <div class="project-card" onclick="openModal('modal-app-1')">
+                    <div class="card-icon"><i class="fab fa-youtube"></i></div>
                     <h3>YTdownloader</h3>
-                    <p>yt-dlp ile geliştirilmiş video indirme aracı. Sürüm ve kaynak kod bilgilerine göz at.</p>
-                    <button class="details-btn" type="button" onclick="openModal('modal-app-1')">Uygulamayı incele <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
-                </article>
+                    <p>yt-dlp kütüphanesini kullanarak yapılan YouTube video indirme programı.</p>
+                    <button class="details-btn">Uygulamayı İncele <i class="fas fa-arrow-right"></i></button>
+                </div>
             </div>
         </div>
-    </main>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 Yiğit Taşçı | Proje Portfolyosu</p>
-    </footer>
+    <!-- YTdownloader Modal -->
+    <div id="modal-app-1" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal-app-1')">&times;</span>
+            <h2>YTdownloader</h2>
 
-    <div id="modal-app-1" class="modal" aria-hidden="true">
-        <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="yt-title">
-            <button class="close-btn" type="button" aria-label="Pencereyi kapat" onclick="closeModal('modal-app-1')">&times;</button>
-            <h2 id="yt-title">YTdownloader</h2>
             <div class="project-detail-section">
-                <h3><i class="fas fa-info-circle" aria-hidden="true"></i> Hakkında</h3>
-                <p>yt-dlp kütüphanesiyle geliştirilen bu araç için bu site klasöründe güncel kurulum dosyası bulunmuyor. Eski indirme adresleri kaldırıldı; en güncel sürüm bilgisi ve kaynaklar proje deposunda yer alıyor.</p>
-                <a class="nav-btn repo-link" href="https://github.com/tasciyigit/portfolio/releases" target="_blank" rel="noopener noreferrer">Sürümleri görüntüle <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <h3><i class="fas fa-info-circle"></i> Hakkında</h3>
+                <p>Bu uygulama, güçlü <strong>yt-dlp</strong> kütüphanesini kullanarak YouTube videolarını yüksek
+                    kalitede indirmenizi sağlar. Basit arayüzü ile linki yapıştırıp formatı seçmeniz yeterlidir.</p>
             </div>
-        </section>
+
+            <div class="project-detail-section">
+                <h3><i class="fas fa-download"></i> İndir</h3>
+                <div class="split-container">
+                    <div class="split-side windows-side">
+                        <div class="os-icon"><i class="fab fa-windows"></i></div>
+                        <h4>Windows</h4>
+                        <button class="nav-btn download-btn"
+                            onclick="closeModal('modal-app-1'); openModal('modal-win-warning')">En son sürümü indir
+                            (v1.0) <i class="fas fa-download"></i></button>
+                    </div>
+
+                    <div class="split-side mac-side">
+                        <div class="os-icon"><i class="fab fa-apple"></i></div>
+                        <h4>macOS</h4>
+                        <button class="nav-btn download-btn"
+                            onclick="closeModal('modal-app-1'); openModal('modal-mac-warning')">En son sürümü indir
+                            (v1.0) <i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- macOS Warning Modal -->
+    <div id="modal-mac-warning" class="modal">
+        <div class="modal-content" style="max-width: 600px; border-color: #ffcc00;">
+            <span class="close-btn" onclick="closeModal('modal-mac-warning')">&times;</span>
+            <h2 style="color: #ffcc00;"><i class="fas fa-exclamation-triangle"></i> macOS Kullanıcılarının Dikkatine</h2>
+
+            <div class="project-detail-section" style="border-bottom: none;">
+                <p><strong>Uygulamayı açarken "Tanınmayan Geliştirici" uyarısı alabilirsiniz.</strong></p>
+                <p style="margin-top: 10px; font-size: 0.95rem; color: #ccc;">
+                    Apple, geliştirici sertifikaları için yüksek ücretler talep etmektedir. Bizim gibi bağımsız
+                    geliştiriciler bu ücretleri ödemediğinde, Apple uygulamayı "Tanınmayan Geliştirici" olarak
+                    işaretleyerek dışlamakta ve virüslüymüş gibi şüphe uyandırmaktadır.
+                </p>
+                <p style="margin-top: 10px; color: #00d2be;"><strong>Uygulama tamamen açık kaynaklıdır ve kesinlikle
+                        virüslü veya güvensiz değildir!</strong></p>
+
+                <div style="background: #252525; padding: 15px; border-radius: 8px; margin-top: 20px; text-align: left;">
+                    <h4 style="margin-bottom: 10px; color: #fff;">Nasıl Açılır?</h4>
+                    <ol style="margin-left: 20px; color: #aaa;">
+                        <li>İndirdikten sonra uygulamayı açmaya çalışın.</li>
+                        <li>Uyarı çıkarsa <strong>"Tamam"</strong> diyerek kapatın.</li>
+                        <li><strong>Sistem Ayarları &gt; Gizlilik ve Güvenlik</strong> menüsüne gidin.</li>
+                        <li>En aşağıya inin ve YTdownloader için <strong>"Yine de Aç"</strong> butonuna tıklayın.</li>
+                    </ol>
+                </div>
+
+                <div style="margin-top: 25px; text-align: center;">
+                    <a href="https://github.com/tasciyigit/portfolio/releases/download/v1.0.0/YTDownloader_Setup.dmg"
+                        class="nav-btn" style="background-color: #ffcc00; color: #000; border: none; font-weight: bold;"
+                        download>
+                        Anladım, İndirmeyi Başlat <i class="fas fa-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Windows Warning Modal -->
+    <div id="modal-win-warning" class="modal">
+        <div class="modal-content" style="max-width: 600px; border-color: #00adef;">
+            <span class="close-btn" onclick="closeModal('modal-win-warning')">&times;</span>
+            <h2 style="color: #00adef;"><i class="fas fa-shield-alt"></i> Windows Kullanıcılarının Dikkatine</h2>
+
+            <div class="project-detail-section" style="border-bottom: none;">
+                <p><strong>Uygulamayı açarken "Windows kişisel bilgisayarınızı korudu" şeklinde bir SmartScreen uyarısı
+                        alabilirsiniz.</strong></p>
+                <p style="margin-top: 10px; font-size: 0.95rem; color: #ccc;">
+                    Microsoft, geliştirici sertifikaları için yüksek ücretler talep etmektedir. Bizim gibi bağımsız
+                    geliştiriciler bu ücretleri ödemediğinde, Windows Defender SmartScreen uygulamayı "Tanınmayan
+                    Uygulama" olarak işaretleyerek başlatılmasını engeller ve virüslüymüş gibi şüphe uyandırır.
+                </p>
+                <p style="margin-top: 10px; color: #00adef;"><strong>Uygulama tamamen açık kaynaklıdır ve kesinlikle
+                        virüslü veya güvensiz değildir!</strong></p>
+
+                <div style="background: #252525; padding: 15px; border-radius: 8px; margin-top: 20px; text-align: left;">
+                    <h4 style="margin-bottom: 10px; color: #fff;">Nasıl Açılır?</h4>
+                    <ol style="margin-left: 20px; color: #aaa;">
+                        <li>İndirdiğiniz <strong>.exe</strong> dosyasını çalıştırın.</li>
+                        <li>Ekrana "Windows kişisel bilgisayarınızı korudu" şeklinde mavi bir uyarı gelecektir.</li>
+                        <li>Bu ekranda sol üstteki <strong>"Ek bilgi"</strong> yazısına tıklayın.</li>
+                        <li>Ardından sağ altta beliren <strong>"Yine de çalıştır"</strong> butonuna tıklayın.</li>
+                    </ol>
+                </div>
+
+                <div style="margin-top: 25px; text-align: center;">
+                    <a href="https://github.com/tasciyigit/portfolio/releases/download/v1.0.0/YTdownloader_Setup.exe"
+                        class="nav-btn" style="background-color: #00adef; color: #fff; border: none; font-weight: bold;"
+                        download>
+                        Anladım, İndirmeyi Başlat <i class="fas fa-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
     </div>
 
     <script src="script.js"></script>

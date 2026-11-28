@@ -64,8 +64,8 @@ header h1 {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
 }
 
 /* Proje Kartları (Kutucuklar) */
@@ -113,6 +113,11 @@ header h1 {
     transition: all 0.3s;
 }
 
+.app-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
 .project-card:hover .details-btn {
     background-color: #00d2be;
     color: #121212;
@@ -148,9 +153,8 @@ footer {
     margin: 5% auto;
     padding: 40px;
     border: 1px solid #00d2be;
-    width: min(800px, calc(100% - 32px));
-    max-height: 90vh;
-    overflow-y: auto;
+    width: 80%;
+    max-width: 800px;
     border-radius: 10px;
     position: relative;
     box-shadow: 0 0 30px rgba(0, 210, 190, 0.3);
@@ -175,9 +179,6 @@ footer {
     font-size: 28px;
     font-weight: bold;
     cursor: pointer;
-    background: transparent;
-    border: 0;
-    line-height: 1;
 }
 
 .close-btn:hover {
@@ -541,77 +542,9 @@ code {
     box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
 }
 
-.app-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    text-decoration: none;
-}
-
-.repo-link {
-    margin-top: 8px;
-}
-
-a:focus-visible,
-button:focus-visible {
-    outline: 3px solid #fff;
-    outline-offset: 3px;
-}
-
-.contact-info > p a {
-    color: #00d2be;
-}
-
 /* Mobil Uyumluluk */
 @media (max-width: 768px) {
     .split-container {
         flex-direction: column;
-    }
-}
-
-@media (max-width: 560px) {
-    header {
-        padding: 36px 0;
-    }
-
-    header h1 {
-        font-size: 2.35rem;
-    }
-
-    .container {
-        padding: 0 16px;
-    }
-
-    .header-buttons {
-        gap: 10px;
-    }
-
-    .header-buttons .nav-btn {
-        flex: 1 1 140px;
-        padding: 10px 12px;
-        font-size: 0.95rem;
-    }
-
-    .projects-section,
-    .about-section,
-    .contact-section {
-        padding: 36px 0;
-    }
-
-    .modal-content {
-        margin: 16px auto;
-        padding: 24px 18px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
     }
 }
