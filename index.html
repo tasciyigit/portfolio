@@ -37,29 +37,29 @@
 
         <div class="project-card" onclick="openModal('modal-wifi-jammer')">
           <div class="card-icon"><i class="fas fa-ban"></i></div>
-          <h3>Wi-Fi Sinyal Kesici</h3>
-          <p>Seçilen ağa deauth paketleri yollayarak bağlantıları koparan siber güvenlik projesi.</p>
+          <h3>Kablosuz Ağ Güvenliği</h3>
+          <p>Kablosuz ağ güvenliği ve güvenli test ortamlarının önemini ele alan çalışma.</p>
           <button class="details-btn">Projeyi İncele <i class="fas fa-arrow-right"></i></button>
         </div>
 
         <div class="project-card" onclick="openModal('modal-wifi-msg')">
           <div class="card-icon"><i class="fas fa-wifi"></i></div>
           <h3>Internetsiz Mesajlaşma Cihazı</h3>
-          <p>Nerede olursan ol 50 metre mesafede mesajlaşma.</p>
+          <p>Yerel erişim noktası üzerinden çevrimdışı mesajlaşma denemesi.</p>
           <button class="details-btn">Projeyi İncele <i class="fas fa-arrow-right"></i></button>
         </div>
 
         <div class="project-card" onclick="openModal('modal-3')">
           <div class="card-icon"><i class="fas fa-key"></i></div>
-          <h3>Python Şifre Kırma Simülasyonu</h3>
-          <p>Brute-force mantığı ile şifre kırma algoritması demosu.</p>
+          <h3>Şifre Tahmin Simülasyonu</h3>
+          <p>Kısa ve basit parolaların neden kolay tahmin edilebildiğini gösteren eğitim demosu.</p>
           <button class="details-btn">Projeyi İncele <i class="fas fa-arrow-right"></i></button>
         </div>
 
         <div class="project-card" onclick="openModal('modal-5')">
           <div class="card-icon"><i class="fas fa-robot"></i></div>
-          <h3>Şifreli bomba (C++)</h3>
-          <p>Girdiğin süre içerisinde şifreyi bilemesen patlayan Arduino projesi.</p>
+          <h3>Arduino Zamanlayıcı Oyunu</h3>
+          <p>LCD, tuş takımı ve LED'lerle çalışan, tamamen zararsız bir süreli bulmaca oyunu.</p>
           <button class="details-btn">Projeyi İncele <i class="fas fa-arrow-right"></i></button>
         </div>
 
@@ -68,26 +68,24 @@
   </section>
 
   <footer>
-    <p>&copy; 2025 Yiğit Taşçı | Proje Portfolyosu</p>
+    <p>&copy; 2026 Yiğit Taşçı | Proje Portfolyosu</p>
   </footer>
 
   <div id="modal-3" class="modal">
     <div class="modal-content">
       <span class="close-btn" onclick="closeModal('modal-3')">&times;</span>
-      <h2>Python Şifre Kırma Simülasyonu</h2>
+      <h2>Şifre Tahmin Simülasyonu</h2>
 
       <div class="project-detail-section">
         <h3><i class="fas fa-bullseye"></i> Amaç</h3>
-        <p>Kullanıcının belirlediği şifreyi, olası tüm kombinasyonları (en düşük karakterden en yükseğe doğru) hızlıca
-          deneyerek bulmaya çalışan bir **Brute-Force algoritmasının** çalışma mantığını göstermek. Deneme hızı,
-          kullanılan bilgisayarın işlem gücüne bağlıdır.</p>
+        <p>Bu demo, yalnızca test için belirlenen kısa bir metin üzerinde rastgele tahminlerin nasıl çalıştığını gösterir. Gerçek hesaplarda veya başkasına ait parolalarda kullanılmak üzere tasarlanmamıştır.</p>
       </div>
 
       <div class="project-detail-section">
         <h3><i class="fas fa-video"></i> Video</h3>
         <div class="video-container">
           <video controls>
-            <source src="https://github.com/tasciyigit/portfolio/releases/download/v1.0.0/sifrebulma.mp4"
+            <source src="videos/sifrebulma.mp4"
               type="video/mp4">
             Tarayıcınız video etiketini desteklemiyor.
           </video>
@@ -155,26 +153,19 @@ if __name__ == "__main__":
   <div id="modal-5" class="modal">
     <div class="modal-content">
       <span class="close-btn" onclick="closeModal('modal-5')">&times;</span>
-      <h2>Şifreli bomba </h2>
+      <h2>Arduino Zamanlayıcı Oyunu</h2>
 
       <div class="project-detail-section">
         <h3><i class="fas fa-bullseye"></i> Amaç</h3>
-        <p>Bu proje, Keypad (Tuş Takımı), LCD Ekran ve Arduino Uno kullanılarak geliştirilmiş, **kompleks bir şifreli
-          imha simülasyonudur** (Bomb Defusal Game). Projenin amacı, kullanıcının belirlediği süre ve şifre ile kurulan
-          zamanlayıcıyı devreye sokmak ve geri sayım bitmeden doğru şifreyi girerek sistemi durdurmayı sağlamaktır.</p>
-        <p>Proje, bir Arduino projesinde sıklıkla kullanılan birden fazla temel fonksiyonu bir araya getirir: **Gelişmiş
-          Keypad okuma**, **LCD Ekran üzerinden kullanıcı etkileşimi (kurulum)**, **zamanlayıcı yönetimi (`millis()`)**
-          ve **sesli/görsel geri bildirimler (LED/Buzzer)**.</p>
-        <p>Yanlış şifre girildiğinde süre kısaltılır ve uyarılar verilirken, süre dolduğunda ise görsel ve sesli
-          **'Patlama Efekti'** ile oyun sonlanır. Bu, gerçek dünya kilit sistemlerinin veya oyun tasarımlarının temel
-          mantığını sergiler.</p>
+        <p>Arduino Uno, tuş takımı ve LCD ile hazırlanan bu süreli bulmaca oyununda oyuncu, geri sayım bitmeden doğru kodu girmeye çalışır.</p>
+        <p>Proje yalnızca LED ve buzzer ile oyun geri bildirimi verir; patlayıcı veya tehlikeli bir parça içermez. Tuş takımı, ekran ve zamanlayıcı kullanımı için hazırlanmış bir elektronik öğrenme çalışmasıdır.</p>
       </div>
 
       <div class="project-detail-section">
         <h3><i class="fas fa-video"></i> Video</h3>
         <div class="video-container">
           <video controls>
-            <source src="https://github.com/tasciyigit/portfolio/releases/download/v1.0.0/bomba.mp4" type="video/mp4">
+            <source src="videos/bomba.mp4" type="video/mp4">
             Tarayıcınız video etiketini desteklemiyor.
           </video>
         </div>
@@ -466,24 +457,18 @@ void sureBelirleEkrani() {
   <div id="modal-wifi-msg" class="modal">
     <div class="modal-content">
       <span class="close-btn" onclick="closeModal('modal-wifi-msg')">&times;</span>
-      <h2>Internetsiz Mesajlaşma Cihazı</h2>
+      <h2>İnternetsiz Mesajlaşma Cihazı</h2>
 
       <div class="project-detail-section">
         <h3><i class="fas fa-bullseye"></i> Amaç</h3>
-        <p>Acil durumlarda, köy, dağ gibi internetin çekmediği alanlarda veya internet altyapısının olmadığı yerlerde
-          haberleşmeyi sağlamak. Cihaz kendi Axess Point'ini (Erişim Noktası) açarak, telefon veya bilgisayarların bu
+        <p>İnternet bağlantısının olmadığı ortamlarda yerel ağ üzerinden mesajlaşmayı denemek. Cihaz kendi erişim noktasını açarak, telefon veya bilgisayarların bu
           ağa bağlanmasını ve cihazın IP adresi üzerinden web arayüzüne girerek diğer kullanıcılarla mesajlaşmasını
           sağlar. Tamamen yerel bir ağ üzerinde çalışır, internet gerektirmez.</p>
       </div>
 
       <div class="project-detail-section">
-        <h3><i class="fas fa-video"></i> Video</h3>
-        <div class="video-container">
-          <video controls>
-            <source src="https://github.com/tasciyigit/portfolio/releases/download/v1.0.0/telsiz.mp4" type="video/mp4">
-            Tarayıcınız video etiketini desteklemiyor.
-          </video>
-        </div>
+        <h3><i class="fas fa-video"></i> Tanıtım</h3>
+        <p>Bu proje için henüz bir tanıtım videosu eklenmedi.</p>
       </div>
 
       <div class="project-detail-section">
@@ -496,12 +481,10 @@ void sureBelirleEkrani() {
       <div class="project-detail-section">
         <h3><i class="fas fa-project-diagram"></i> Şema</h3>
         <div class="schema-container">
-          <!-- Placeholder for schema image -->
-          <img src="https://github.com/tasciyigit/portfolio/releases/download/v1.0.0/telsizkossemasi.png"
+          <img src="images/telsizkossemasi.png" loading="lazy"
             alt="Devre Şeması"
-            style="min-height: 200px; background: #eee; display: flex; align-items: center; justify-content: center; color: #555;"
-            onload="if(this.src=='')this.style.display='none'">
-          <p class="schema-desc">Devre şeması buraya eklenecek.</p>
+            style="min-height: 200px; background: #eee;">
+          <p class="schema-desc">Mesajlaşma cihazının bağlantı şeması.</p>
         </div>
       </div>
 
@@ -519,29 +502,21 @@ void sureBelirleEkrani() {
   <div id="modal-wifi-jammer" class="modal">
     <div class="modal-content">
       <span class="close-btn" onclick="closeModal('modal-wifi-jammer')">&times;</span>
-      <h2>Wi-Fi Sinyal Kesici (Deauther)</h2>
+      <h2>Kablosuz Ağ Güvenliği</h2>
 
       <div class="project-detail-section">
         <h3><i class="fas fa-bullseye"></i> Çalışma Mantığı</h3>
-        <p>Bu proje, bir donanımın doğrudan hedef olarak seçilen bir Wi-Fi ağına (örneğin modem) sürekli olarak <strong>Deauthentication (Kimlik doğrulama iptali)</strong> paketleri göndererek ağ trafiğine aşırı yüklenmesini ve ağı "patlatmasını" konu alır.</p>
-        <p>Normalde modem ve ona bağlı cihazlar sürekli haberleşerek bağlantıyı canlı tutar. Bu cihaz ise araya girip, modemin ağzından cihazlara "bağlantıyı kes" komutu yollar. Sonuç olarak modemin kafası karışır ve ağa bağlı olan tüm cihazların (telefon, bilgisayar, televizyon vb.) interneti kesilir. Hedef ağa yeniden bağlanmaya çalışıldığında ise sürekli hata vererek atar; kısacası cihaz ben kapatana kadar hedef Wi-Fi ağı hiçbir şekilde kullanılamaz hale gelir.</p>
+        <p>Bu çalışma, kablosuz ağlarda bağlantı yönetimi ve güvenli yapılandırma konularını inceler. Denemeler yalnızca sahibinin açık izni olan, internete bağlı olmayan kontrollü laboratuvar ortamlarında yapılmalıdır.</p>
       </div>
 
       <div class="project-detail-section">
         <h3><i class="fas fa-video"></i> Video</h3>
-        <div class="video-container">
-          <video controls>
-            <source src="https://github.com/tasciyigit/portfolio/releases/download/v1.0.0/sinyalkesici.mp4" type="video/mp4">
-            Tarayıcınız video etiketini desteklemiyor.
-          </video>
-        </div>
+        <p>Bu çalışma için şu an bir tanıtım videosu veya indirilebilir dosya paylaşılmıyor.</p>
       </div>
 
       <div class="project-detail-section warning-section" style="background-color: rgba(255, 60, 60, 0.1); border-left: 4px solid #ff3c3c; padding: 15px; border-radius: 5px;">
-        <h3 style="color: #ff3c3c; margin-top: 0;"><i class="fas fa-exclamation-triangle"></i> Yasal Uyarı ve Sorumluluk Reddi</h3>
-        <p><strong>Bu proje tamamen eğitim amaçlı ve siber güvenlik farkındalığı yaratmak için geliştirilmiştir.</strong></p>
-        <p>Bir başkasının Wi-Fi ağına sahibinin izni olmadan müdahale etmek, bağlantıları kesmek, engellemek veya sistemi erişilmez kılmak <strong>ciddi bir siber suçtur</strong>. Türk Ceza Kanunu'na (ve evrensel hukuk kurallarına) göre bilişim sistemini engelleme veya bozma suçları ağır hapis ve adli para cezaları ile sonuçlanabilmektedir.</p>
-        <p><em>Kötüye kullanım riskinden dolayı bu projenin kaynak kodları kesinlikle paylaşılmamaktadır.</em> Lütfen bu tür cihazları ve bilgileri sadece kendi ağlarınızda, kendi sistemlerinizin güvenliğini test etmek amacıyla yasal sınırlar çerçevesinde kullanınız.</p>
+        <h3 style="color: #00d2be; margin-top: 0;"><i class="fas fa-shield-alt"></i> Güvenli Kullanım</h3>
+        <p>Bu sayfada ağı etkileyebilecek kod veya uygulama adımları paylaşılmıyor. Ağ güvenliği çalışmaları yalnızca yetkili ve kontrollü ortamlarda yürütülmelidir.</p>
       </div>
     </div>
   </div>

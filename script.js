@@ -1,10 +1,16 @@
 // Modal açma fonksiyonu
+let previousFocus = null;
+
 function openModal(modalId) {
     var modal = document.getElementById(modalId);
     if (modal) {
+        previousFocus = document.activeElement;
         modal.style.display = "block";
+        modal.setAttribute("aria-hidden", "false");
         // Sayfanın arkasının kaymasını engelle
         document.body.style.overflow = "hidden";
+        const closeButton = modal.querySelector('.close-btn');
+        if (closeButton) closeButton.focus();
     }
 }
 
@@ -13,19 +19,34 @@ function closeModal(modalId) {
     var modal = document.getElementById(modalId);
     if (modal) {
         modal.style.display = "none";
+        modal.setAttribute("aria-hidden", "true");
         // Kaydırmayı geri aç
-        document.body.style.overflow = "auto";
+        const anotherModalIsOpen = [...document.querySelectorAll('.modal')]
+            .some(item => item.style.display === "block");
+        document.body.style.overflow = anotherModalIsOpen ? "hidden" : "auto";
+        if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus();
     }
 }
 
 // Kullanıcı modalın dışına (siyah alana) tıklarsa kapat
-window.onclick = function (event) {
-    // Tıklanan elementin "modal" class'ına sahip olup olmadığını kontrol et
+window.addEventListener('click', function (event) {
     if (event.target.classList.contains('modal')) {
-        event.target.style.display = "none";
+        closeModal(event.target.id);
+    }
+});
+
+window.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape') return;
+    const openModalElement = [...document.querySelectorAll('.modal')]
+        .find(item => item.style.display === "block");
+    if (openModalElement) closeModal(openModalElement.id);
+
+    const lightbox = document.getElementById('imgLightbox');
+    if (lightbox && lightbox.style.display === "block") {
+        lightbox.style.display = "none";
         document.body.style.overflow = "auto";
     }
-}
+});
 
 // Kopyalama Butonlarını Ekleme Fonksiyonu
 function addCopyButtons() {
